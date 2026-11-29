@@ -1,8 +1,8 @@
 # Ameblo Theme Discovery Summary
 
-Generated at: 2026-11-29T14:52:06Z
+Generated at: 2026-11-29T23:35:52Z
 
-Parsed articles: 129
+Parsed articles: 130
 
 This summary uses URL, metadata, short excerpts, detected keywords, and candidate phrases only. It does not store full Ameblo article text.
 

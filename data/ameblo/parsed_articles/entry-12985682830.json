@@ -1,0 +1,23 @@
+{
+  "url": "https://ameblo.jp/kinegawareds/entry-12985682830.html",
+  "entry_id": "entry-12985682830",
+  "theme_id": "reds_general",
+  "theme_label": "木根川レッズ全般",
+  "title": "『敢えて今のこのタイミングで』",
+  "published_at": "2026-11-30",
+  "fetched_at": "2026-11-29T23:35:50Z",
+  "status": "fetched",
+  "text_length": 281,
+  "content_excerpt_for_review": "敢えて今のこのタイミングで こんな過去記事を貼ります。 『弱くても勝てます～青志先生とへっぽこ高校球児の野望～』 弱くても勝てます～青志先生とへっぽこ高校球児の野望～というドラマが放映されています。これは、何年前だったか「正面衝突」という打...",
+  "detected_keywords": [],
+  "candidate_phrases": [],
+  "summary_for_internal_review": "検出キーワードなし。AIレビューまたは手動確認が必要。",
+  "raw_path": "data/ameblo/raw_articles/entry-12985682830.html",
+  "parsed_path": "data/ameblo/parsed_articles/entry-12985682830.json",
+  "content_hash": "a2e0c3baa6626268304f5f905b5db084aa57f6bd46cf5a32b0164e4884e0a400",
+  "source_policy": {
+    "public_republish_allowed": false,
+    "store_full_text_in_repo": false,
+    "use_for_internal_theme_discovery": true
+  }
+}
