@@ -1,0 +1,23 @@
+{
+  "url": "https://ameblo.jp/kinegawareds/entry-12986093420.html",
+  "entry_id": "entry-12986093420",
+  "theme_id": "reds_general",
+  "theme_label": "木根川レッズ全般",
+  "title": "『2026・・・足跡』",
+  "published_at": "2026-12-05",
+  "fetched_at": "2026-12-04T20:11:32Z",
+  "status": "fetched",
+  "text_length": 974,
+  "content_excerpt_for_review": "2026・・・足跡 まずはレッズのチビっ子軍団。 10/12に元気にTボール大会に参加。 活躍出来たかどうか？はさておき これからのレッズを背負っていく 金の卵たちです。（笑顔） たった2人の6年生 同じレッズのユニフォームを着ての 最後の...",
+  "detected_keywords": [],
+  "candidate_phrases": [],
+  "summary_for_internal_review": "検出キーワードなし。AIレビューまたは手動確認が必要。",
+  "raw_path": "data/ameblo/raw_articles/entry-12986093420.html",
+  "parsed_path": "data/ameblo/parsed_articles/entry-12986093420.json",
+  "content_hash": "eb1b714ca98f315259a29d6d53778b69b1a745c72da06fcb17d410b7b7963638",
+  "source_policy": {
+    "public_republish_allowed": false,
+    "store_full_text_in_repo": false,
+    "use_for_internal_theme_discovery": true
+  }
+}
