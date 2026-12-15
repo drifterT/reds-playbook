@@ -1,0 +1,23 @@
+{
+  "url": "https://ameblo.jp/kinegawareds/entry-12984189853.html",
+  "entry_id": "entry-12984189853",
+  "theme_id": "reds_general",
+  "theme_label": "木根川レッズ全般",
+  "title": "『無理って言わな〜い！！』",
+  "published_at": "2026-12-15",
+  "fetched_at": "2026-12-15T09:17:35Z",
+  "status": "fetched",
+  "text_length": 829,
+  "content_excerpt_for_review": "無理って言わな〜い！！ バスケットボールでの 風刺動画になります。 是非とも 子供たちと一緒に見てください。 そして こんな質問をしてみてください。 上・中・下で 出来るようになるのは 誰だろう？ 「上」は投げる前から 無理だぁ〜と言って諦...",
+  "detected_keywords": [],
+  "candidate_phrases": [],
+  "summary_for_internal_review": "検出キーワードなし。AIレビューまたは手動確認が必要。",
+  "raw_path": "data/ameblo/raw_articles/entry-12984189853.html",
+  "parsed_path": "data/ameblo/parsed_articles/entry-12984189853.json",
+  "content_hash": "29c0d1bd428164d647ca592a80e96cfafdde7fc437429e6cff7e8b5e0936a16c",
+  "source_policy": {
+    "public_republish_allowed": false,
+    "store_full_text_in_repo": false,
+    "use_for_internal_theme_discovery": true
+  }
+}
