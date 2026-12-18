@@ -1,8 +1,8 @@
 # Ameblo Theme Discovery Summary
 
-Generated at: 2026-12-18T11:51:18Z
+Generated at: 2026-12-18T17:14:08Z
 
-Parsed articles: 132
+Parsed articles: 133
 
 This summary uses URL, metadata, short excerpts, detected keywords, and candidate phrases only. It does not store full Ameblo article text.
 
@@ -25,7 +25,7 @@ This summary uses URL, metadata, short excerpts, detected keywords, and candidat
 
 ## バッティング候補
 
-- Matched articles: 22
+- Matched articles: 23
 - URLs:
   - https://ameblo.jp/kinegawareds/entry-12840590860.html
   - https://ameblo.jp/kinegawareds/entry-12847678272.html
@@ -42,7 +42,7 @@ This summary uses URL, metadata, short excerpts, detected keywords, and candidat
 
 ## 走塁候補
 
-- Matched articles: 28
+- Matched articles: 29
 - URLs:
   - https://ameblo.jp/kinegawareds/entry-12847046140.html
   - https://ameblo.jp/kinegawareds/entry-12860102703.html
@@ -59,7 +59,7 @@ This summary uses URL, metadata, short excerpts, detected keywords, and candidat
 
 ## 指導方法候補
 
-- Matched articles: 62
+- Matched articles: 63
 - URLs:
   - https://ameblo.jp/kinegawareds/entry-12791952988.html
   - https://ameblo.jp/kinegawareds/entry-12793081944.html
@@ -71,7 +71,7 @@ This summary uses URL, metadata, short excerpts, detected keywords, and candidat
   - https://ameblo.jp/kinegawareds/entry-12848058772.html
   - https://ameblo.jp/kinegawareds/entry-12849487590.html
   - https://ameblo.jp/kinegawareds/entry-12854964111.html
-- Matched keywords: 指導, コーチ, 育成, 伝える, 見る, 評価
+- Matched keywords: 指導, コーチ, 育成, 見る, 伝える, 評価
 - Needs AI review: yes
 
 ## 身体構造・ストレッチ候補

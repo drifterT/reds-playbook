@@ -1,0 +1,58 @@
+{
+  "url": "https://ameblo.jp/kinegawareds/entry-12987566380.html",
+  "entry_id": "entry-12987566380",
+  "theme_id": "reds_general",
+  "theme_label": "木根川レッズ全般",
+  "title": "『2026 VS 親父軍団 ガチンコ対決』",
+  "published_at": "2026-12-18",
+  "fetched_at": "2026-12-18T17:14:06Z",
+  "status": "fetched",
+  "text_length": 1858,
+  "content_excerpt_for_review": "2026 VS 親父軍団 ガチンコ対決 もうこんな時間かぁ～ 日付が変わると いよいよ明日（19日）が 2026年の納会＆卒団式になります。 （1年が早い！！😭） その一週間前の日曜日に開催された 毎年恒例の 選手 VS コーチ＆親父軍団の...",
+  "detected_keywords": [
+    {
+      "category": "指導方法",
+      "keyword": "コーチ",
+      "count": 6
+    },
+    {
+      "category": "バッティング",
+      "keyword": "スイング",
+      "count": 2
+    },
+    {
+      "category": "ルール",
+      "keyword": "ランナー",
+      "count": 1
+    },
+    {
+      "category": "指導方法",
+      "keyword": "監督",
+      "count": 1
+    },
+    {
+      "category": "指導方法",
+      "keyword": "見る",
+      "count": 1
+    }
+  ],
+  "candidate_phrases": [
+    "選手 VS コーチ＆親父軍団の",
+    "コーチ陣との対決です",
+    "これがコーチたちの声",
+    "低学年のコーチに対する野次",
+    "村橋コーチ（ムラ）",
+    "一塁ランナームラ",
+    "この日、コーチ側ベンチから",
+    "この4年生チトセのスイング"
+  ],
+  "summary_for_internal_review": "検出キーワード: コーチ / スイング / ランナー / 監督 / 見る",
+  "raw_path": "data/ameblo/raw_articles/entry-12987566380.html",
+  "parsed_path": "data/ameblo/parsed_articles/entry-12987566380.json",
+  "content_hash": "a5d14095018b6a982e3c2a9903936bc29d4c3ff8bc4b445976199e6b32362137",
+  "source_policy": {
+    "public_republish_allowed": false,
+    "store_full_text_in_repo": false,
+    "use_for_internal_theme_discovery": true
+  }
+}
