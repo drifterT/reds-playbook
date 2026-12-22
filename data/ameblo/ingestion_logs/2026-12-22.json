@@ -1,1 +1,14 @@
-[]
+[
+  {
+    "url": "https://ameblo.jp/kinegawareds/entry-12988210462.html",
+    "theme_id": "reds_general",
+    "theme_label": "木根川レッズ全般",
+    "status": "fetched",
+    "first_seen_at": "2026-12-22T22:40:31Z",
+    "last_attempt_at": "2026-12-22T22:40:46Z",
+    "attempt_count": 1,
+    "raw_path": "data/ameblo/raw_articles/entry-12988210462.html",
+    "parsed_path": "data/ameblo/parsed_articles/entry-12988210462.json",
+    "error": null
+  }
+]

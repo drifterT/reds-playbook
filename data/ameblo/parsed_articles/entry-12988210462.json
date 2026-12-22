@@ -1,0 +1,38 @@
+{
+  "url": "https://ameblo.jp/kinegawareds/entry-12988210462.html",
+  "entry_id": "entry-12988210462",
+  "theme_id": "reds_general",
+  "theme_label": "木根川レッズ全般",
+  "title": "『2026納会＆卒団式』",
+  "published_at": "2026-12-22",
+  "fetched_at": "2026-12-22T22:40:46Z",
+  "status": "fetched",
+  "text_length": 1437,
+  "content_excerpt_for_review": "2026納会＆卒団式 今年は2名の6年生が 無事に卒団を迎える事が出来ました。（笑顔） 優勝旗、今年は3本飾る事が出来たね。 まずは今年入部した選手の紹介です。 6年生のシュンスケも今年の入部。 1人だけ背が高いので 膝立ちで舞台の上から挨...",
+  "detected_keywords": [
+    {
+      "category": "指導方法",
+      "keyword": "コーチ",
+      "count": 2
+    },
+    {
+      "category": "指導方法",
+      "keyword": "監督",
+      "count": 1
+    }
+  ],
+  "candidate_phrases": [
+    "普段はコーチたちの話をよそに",
+    "番号を読み上げるコーチの声には",
+    "ってのが監督の願いです"
+  ],
+  "summary_for_internal_review": "検出キーワード: コーチ / 監督",
+  "raw_path": "data/ameblo/raw_articles/entry-12988210462.html",
+  "parsed_path": "data/ameblo/parsed_articles/entry-12988210462.json",
+  "content_hash": "cf5719477fd61fb2e171a5de03ed803111c9427d9c13e020f395ea1737a558fb",
+  "source_policy": {
+    "public_republish_allowed": false,
+    "store_full_text_in_repo": false,
+    "use_for_internal_theme_discovery": true
+  }
+}
